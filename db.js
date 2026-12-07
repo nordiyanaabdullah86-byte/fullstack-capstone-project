@@ -2,7 +2,7 @@ require('dotenv').config();
 const { MongoClient } = require('mongodb');
 
 const url = process.env.MONGO_URL;
-const dbName = 'giftlink';
+const dbName = 'giftdb';
 
 let client;
 let dbInstance = null;
