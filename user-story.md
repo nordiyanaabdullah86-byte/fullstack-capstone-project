@@ -1,16 +1,17 @@
 # User Story Template
 
-**Title:** [Brief summary of the feature or task]
+**Title:** [Feature or Task Title]
 
 **User Story:**
-As a **[type of user, e.g., registered user / guest / admin]**,
-I want to **[perform some action or access a feature]**,
-So that **[I can achieve a specific goal or benefit]**.
+As a **[user role]**,
+I need to **[desired action or capability]**,
+So that **[expected value or outcome]**.
+
+**Details and Assumptions:**
+- Assumes the user has a valid network connection and access to the GiftLink platform.
+- Assumes backend API endpoints and database collections are initialized.
 
 **Acceptance Criteria:**
-- [ ] Criterion 1
-- [ ] Criterion 2
-- [ ] Criterion 3
-
-**Priority:** [High / Medium / Low]
-**Story Points:** [1 / 2 / 3 / 5 / 8]
+- **Given** a user is on the application page,
+  **When** they submit valid input data,
+  **Then** the system processes the request and displays the expected result.
