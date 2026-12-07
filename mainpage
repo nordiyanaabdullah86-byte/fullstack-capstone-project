@@ -1,0 +1,2 @@
+$ curl -X GET http://localhost:3060/api/gifts
+[{"id":"1","name":"Wooden Bookshelf","category":"Living","condition":"Like New","age_years":1.2},{"id":"2","name":"Desk Lamp","category":"Office","condition":"New","age_years":0.5}]
